@@ -5,7 +5,12 @@
  *
  */
 
+#include <zephyr/sys/util_macro.h>
+#if IS_ENABLED(CONFIG_ZMK_SPLIT_ROLE_CENTRAL)
+#include "status.h"
+#else
 #include "peripheral_status.h"
+#endif
 
 static struct zmk_widget_status status_widget;
 

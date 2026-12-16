@@ -7,7 +7,7 @@
 
 #include <lvgl.h>
 #include <zmk/endpoints.h>
-#include "../profile_name.h"
+#include "../relay.h"
 
 #define NICEVIEW_PROFILE_COUNT 5
 
@@ -28,12 +28,11 @@ struct status_state {
     bool active_profile_bonded;
     bool profiles_connected[NICEVIEW_PROFILE_COUNT];
     bool profiles_bonded[NICEVIEW_PROFILE_COUNT];
-    uint8_t layer_index;
-    const char *layer_label;
+    char profile_name[PROFILE_NAME_LEN];
     uint8_t wpm[10];
 #else
     bool connected;
-    char profile_name[PROFILE_NAME_LEN];
+    char layer_name[LAYER_NAME_LEN];
 #endif
 };
 
