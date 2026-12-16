@@ -1,0 +1,8 @@
+config NICE_VIEW_PROFILE_NAMES
+    bool "Show the active BLE profile's name on the split peripheral's nice!view"
+    depends on ZMK_SPLIT_RELAY_EVENT
+    depends on ZMK_SPLIT_ROLE_CENTRAL || (ZMK_DISPLAY && !NICE_VIEW_WIDGET_STATUS)
+    select LV_USE_IMG if !ZMK_SPLIT_ROLE_CENTRAL
+    select LV_USE_CANVAS if !ZMK_SPLIT_ROLE_CENTRAL
+    select LV_FONT_MONTSERRAT_14 if !ZMK_SPLIT_ROLE_CENTRAL
+    select LV_FONT_MONTSERRAT_16 if !ZMK_SPLIT_ROLE_CENTRAL
