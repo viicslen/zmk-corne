@@ -7,7 +7,7 @@ manifest:
   projects:
     - name: eyelash_corne
       url: https://github.com/a741725193/zmk-new_corne
-      revision: main
+      revision: 904bf0d97ab188412cd7e0d8644187ee9b67a03f
     - name: zmk
       remote: cormoran
       revision: v0.3-branch+dya
