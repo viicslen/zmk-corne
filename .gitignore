@@ -3,3 +3,4 @@ zmk/
 modules/
 tools/
 .west/
+case/vendor_top_shell.step
